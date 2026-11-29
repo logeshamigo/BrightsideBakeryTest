@@ -1,6 +1,14 @@
 import React from 'react';
 import content from '../content.json';
 
+interface MenuItem {
+  imgSrc: string;
+  imgAlt: string;
+  h3: string;
+  p: string;
+  price: string;
+}
+
 export default function Menu() {
   const c = content.Menu;
   return (
@@ -9,7 +17,7 @@ export default function Menu() {
         {c.h2}
       </h2>
       <ul className="cards">
-        {c.cardItems.map((item, i) => (
+        {c.cardItems.map((item: MenuItem, i: number) => (
             <li key={i} className="card">
               <img src={item.imgSrc} alt={item.imgAlt} width="240" height="160" />
               <h3>
