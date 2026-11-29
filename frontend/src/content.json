@@ -1,0 +1,58 @@
+{
+  "Nav": {
+    "brandHref": "/",
+    "brand": " Brightside ",
+    "sub": "Bakery",
+    "aItems": [
+      {
+        "aHref": "#menu",
+        "a": "Menu"
+      },
+      {
+        "aHref": "#visit",
+        "a": "Visit"
+      }
+    ],
+    "toggle": "Theme"
+  },
+  "Hero": {
+    "eyebrow": "Fresh every morning",
+    "h1": "Bread worth getting up for.",
+    "lede": "Sourdough, pastries and coffee, baked in small batches since 2009.",
+    "ctaHref": "#menu",
+    "cta": "See today's menu",
+    "batchLabel": "Next batch",
+    "batchTime": "7:40 am",
+    "batchNote": "Country sourdough, out of the oven"
+  },
+  "Menu": {
+    "h2": "Today's menu",
+    "cardItems": [
+      {
+        "imgSrc": "img/sourdough.png",
+        "imgAlt": "A round sourdough loaf",
+        "h3": "Country sourdough",
+        "p": "48-hour ferment, crackling crust.",
+        "price": "$7"
+      },
+      {
+        "imgSrc": "img/croissant.png",
+        "imgAlt": "An almond croissant",
+        "h3": "Almond croissant",
+        "p": "Twice-baked, filled with frangipane.",
+        "price": "$5"
+      },
+      {
+        "imgSrc": "img/bun.png",
+        "imgAlt": "A cardamom bun",
+        "h3": "Cardamom bun",
+        "p": "Knotted, glazed, still warm.",
+        "price": "$4"
+      }
+    ]
+  },
+  "Visit": {
+    "strong": "Brightside Bakery",
+    "p": " · 12 Mill Lane · Open 7am–3pm, every day"
+  }
+}
